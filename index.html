@@ -1,72 +1,237 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="./style.css?ver=25032809" rel="stylesheet" />
-    <title>PORTFOLIO</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIM LYANGWON Portfolio</title>
+  <link rel="stylesheet" href="portfolio-0422.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
 </head>
 <body>
-<header class="main">
-    PORTFOLIO
-</header>
-<div class="wrap">
-    <div>
-        <div class="contents">
-            <section>
-                <h1>UX/UI 디블리셔</h1>
-                <div class="info">일관된 사용자 경험을 제공하고 직관적 UI를 디자인합니다.
-                <br/>다양한 환경에서의 프로젝트 진행 경험이 있습니다.</div>
-            </section>
-            <section class="use-tool">
-                <h1>USE TOOL</h1>
-                    <div>
-                        <div class="design">
-                            <ul>
-                                <li><img src="img/ico_photoshop.svg"/><div>Photoshop</div></li>
-                                <li><img src="img/ico_ill.svg"/><div>Illustrator</div></li>
-                                <li><img src="img/ico_xd.svg"/><div>Xd</div></li>
-                                <li><img src="img/ico_figma.svg"/><div>Figma</div></li>
-                                <li><img src="img/ico_zeplin.svg"/><div>Zeplin</div></li>
-                                <li><img src="img/ico_an.png"/><div>Animate</div></li>
-                            </ul>
-                            <p>DESIGN</p>
-                        </div>
-                        <div class="publish">
-                            <ul>                        
-                                <li><img src="img/ico_eclipse.svg"/><div>Eclipse</div></li>
-                                <li><img src="img/ico_vscode.svg"/><div>VScode</div></li>
-                                <li><img src="img/ico_html.svg"/><div>Html</div></li>
-                                <li><img src="img/ico_css.svg"/><div>Css</div></li>
-                                <li><img src="img/ico_js.svg"/><div>Javascript</div></li>
-                                <li><img src="img/ico_jquery.svg"/><div>JQuery</div></li>
-                            </ul>
-                            <p>PUBLISH</p>
-                        </div>
-                        <div class="other">
-                            <ul>
-                                <li><img src="img/ico_websquare.svg"/><div>Websquare</div></li>
-                                <li><img src="img/ico_souecetree.svg"/><div>Sourcetree</div></li>
-                                <li><img src="img/ico_bitbucket.svg"/><div>Bitbucket</div></li>
-                                <li><img src="img/ico_wordpress.svg"/><div>Wordpress</div></li>
-                                <li></li>
-                                <li></li>
-                            </ul>
-                            <p>OTHER</p>
-                        </div>
-                    </div>
-            </section>
-            <section class="project">
-                <h1>PORJECT</h1>
-                <ul>
-                    <li><img src="img/web.png" /><a href="./web.html" target="_self"><p><span>WEB</span></p></a></li>
-                    <li><img src="img/mobile.png" /><a href="ux.html"><p><span>UX/UI</span></p></a></li>
-                    <li><img src="img/contents.png" /><a href="contents.html"><p><span>CONTENTS</span></p></a></li>
-                    <li><img src="img/other.png" /><p><span>OTHER</span></p><div>준비중</div></li>
-                </ul>
-            </section>
+  <nav>
+    <a href="#skill">Skills&Tools</a>
+    <a href="#pro">Project</a>
+    <a href="#ex">Experience</a>
+  </nav>
+  <header>
+    <div class="profile">
+      <div class="profile-left">
+        <div>
+          <img src="img/profile.png" alt="프로필 이미지" class="avatar" />
+          <!-- <div class="social-icons">
+            <a href="https://www.instagram.com/aitopia_shorts/#" target="_blank"><img src="img/ico_insta.png" alt="Instagram" /></a>
+            <a href="https://www.youtube.com/@%EB%AA%A8%EC%85%98%ED%80%B4%EC%A6%88/shorts" target="_blank"><img src="img/ico_you.png" alt="YouTube" /></a>
+            <a href="https://blog.naver.com/t0tooo" target="_blank"><img src="img/ico_blog.png" alt="Blog" /></a>
+          </div> -->
         </div>
+        <div class="profile-text">  
+          <h1>KIM LYANGWON</h1>
+          <h2>UI/UX DESIGNER<br />PUBLISHER</h2>
+          <p>일관된 사용자 경험을 제공하고<br />직관적 UI를 디자인합니다.<br />다양한 환경에서의 프로젝트 진행 경험이 있습니다.</p>
+        </div>  
+      </div>
+      <div class="profile-right">
+        <video class="tankong" autoplay loop muted playsinline>
+          <source src="img/tankong.mp4" type="video/mp4" />
+          <img src="img/tankong.png" alt="탄콩이 대체 이미지" class="tankong" />
+        </video>
+      </div>    
     </div>
-</div>
+  </header>
+
+  <section class="skills" id="skill">
+    <h3><img src="img/icon.png" alt="icon"> Skills & Tools</h3>
+    <div class="skills-grid frame">
+      <!-- 15개 아이콘 예시 -->
+      <div><img src="img/ps.png" alt="Photoshop" /><p>Photoshop</p></div>
+      <div><img src="img/ai.png" alt="Illustrator" /><p>Illustrator</p></div>
+      <div><img src="img/xd.png" alt="XD" /><p>Adobe XD</p></div>
+      <div><img src="img/an.png" alt="Animate" /><p>Animate</p></div>
+      <div><img src="img/figma.png" alt="Figma" /><p>Figma</p></div>
+      <div><img src="img/html.png" alt="HTML" /><p>HTML5</p></div>
+      <div><img src="img/css.png" alt="CSS" /><p>CSS3</p></div>
+      <div><img src="img/js.png" alt="JavaScript" /><p>JavaScript</p></div>
+      <div><img src="img/jquery.png" alt="JQuery" /><p>JQuery</p></div>
+      <div><img src="img/wp.png" alt="Wordpress" /><p>Wordpress</p></div>
+      <div><img src="img/vscode.png" alt="VS Code" /><p>VScode</p></div>
+      <div><img src="img/eclipse.png" alt="Eclipse" /><p>Eclipse</p></div>
+      <div><img src="img/websquare.png" alt="Websquare" /><p>Websquare</p></div>
+      <div><img src="img/bitbucket.png" alt="Bitbucket" /><p>Bitbucket</p></div>
+      <div><img src="img/sourcetree.png" alt="Sourcetree" /><p>Sourcetree</p></div>
+    </div>
+  </section>
+
+  <section class="projects" id="pro">
+    <h3><img src="img/icon.png" alt="icon"> Project</h3>
+    <div class="filter">
+      <span class="on">All</span> | 
+      <span>Web</span> | 
+      <span>UXUI</span> | 
+      <span>Contents</span>
+    </div>
+    <div class="project-grid frame">
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="UXUI" style="background-image: url('img/24.jpg')"><span class="work">관리자 대시보드 사이트 디자인 시스템 구축</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="UXUI" style="background-image: url('img/23.jpg')"><span class="work">관리자 대시보드 사이트</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/01.jpg')"><span class="work">한국투자저축은행 웹(운영)</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="UXUI" style="background-image: url('img/02.png')"><span class="work">한국투자저축은행 모바일(운영)</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="UXUI" style="background-image: url('img/03.png')"><span class="work">KEY bank App(운영)</span></div>
+      <div class="thumb" data-category="Contents" style="background-image: url('img/04.jpg')"><span class="work">배너</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/05.jpg')"><span class="work">에쓰푸드 웹(반응형) 워드프레스</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/06.jpg')"><span class="work">SCMS 관리자 웹(반응형)</span></div>
+      <div class="thumb" data-design="100%" data-category="UXUI" style="background-image: url('img/07.png')"><span class="work">존쿡오더 App</span></div>
+      <div class="thumb" data-category="Contents" style="background-image: url('img/08.png')"><span class="work">SNS 컨텐츠</span></div>
+      <div class="thumb" data-category="Contents" style="background-image: url('img/09.png')"><span class="work">상세페이지</span></div>
+      <div class="thumb" data-category="Contents" style="background-image: url('img/10.png')"><span class="work">배너</span></div>
+      <div class="thumb" data-design="100%" data-category="UXUI" style="background-image: url('img/11.png')"><span class="work">모바일 교통카드 App</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/12.png')"><span class="work">JS리무진 웹(반응형) 워드프레스</span></div>
+      <div class="thumb" data-category="Contents" style="background-image: url('img/13.png')"><span class="work">SNS 컨텐츠</span></div>
+      <div class="thumb" data-category="Contents" style="background-image: url('img/14.png')"><span class="work">브로슈어</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/15.png')"><span class="work">스마트 팩토리 웹(반응형)</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/16.png')"><span class="work">인더스웰 웹(반응형)</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/17.png')"><span class="work">인더스웰 웹(반응형)</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/18.png')"><span class="work">대시보드</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/19.png')"><span class="work">강동경희대치과병원 웹</span></div>
+      <div class="thumb" data-design="100%" data-pub="100%" data-category="web" style="background-image: url('img/20.png')"><span class="work">강동경희대병원</span></div>
+      <div class="thumb" data-pub="100%" data-category="UXUI" style="background-image: url('img/21.png')"><span class="work">신영안심주유소 웹앱</span></div>
+      <div class="thumb" data-pub="100%" data-category="UXUI" style="background-image: url('img/22.png')"><span class="work">스마트마이스 웹앱</span></div>
+    </div>
+    <button class="view-more">view more</button>
+  </section>
+
+  <section class="experience" id="ex">
+    <h3><img src="img/icon.png" alt="icon"> Experience</h3>
+	<div class="frame">
+		<ul class="timeline">
+      <li class="left">삼성전자(파견)<br /><span>Web Designer, Publisher</span><br /><span class="year">2025.05 - 2026.03</span></li>
+		  <li class="right">한국투자저축은행(파견)<br /><span>Web Designer, Publisher</span><br /><span class="year">2022.07 - 2024.12</span></li>
+      <li class="left">에쓰푸드<br /><span>Web Designer, Publisher</span><br /><span class="year">2018.07 - 2022.02</span></li>
+		  <li class="right">디노플러스<br /><span>Web Designer, Publisher</span><br /><span class="year">2017.07 - 2018.06</span></li>
+		  <li class="left">삼성SDS(파견)<br /><span>Web Designer, Publisher</span><br /><span class="year">2013.11 - 2017.03</span></li>
+		  <li class="right">강동경희대병원(파견)<br /><span>Web Designer, Publisher</span><br /><span class="year">2011.02 - 2013.07</span></li>
+      <li class="left">해외이주개발<br /><span>Web Designer, Publisher</span><br /><span class="year">2009.08 - 2010.03</span></li>
+      <li class="right">프리랜서<br /><span>Flash motion</span><br /><span class="year">2005.10 - 2008.06</span></li>
+		  <li class="left">제이엠지텍<br /><span>Web Designer, Publisher</span><br /><span class="year">2003.05 - 2004.10</span></li>
+		</ul>
+	</div>
+  </section>
+
+  <footer>
+    <p>📧 t0tooo@naver.com</p>
+  </footer>
+  <button id="scrollTopBtn" onclick="scrollToTop()">↑</button>
+
+<script>
+    /* 상단 이동 버튼 스크립트 */
+    const btn = document.getElementById("scrollTopBtn");
+    window.onscroll = () => {
+      if (document.documentElement.scrollTop > 200) { btn.classList.add("show"); } 
+      else { btn.classList.remove("show"); }
+    };
+    function scrollToTop() { window.scrollTo({ top: 0, behavior: "smooth" }); }
+
+    /* 프로젝트 필터 및 더보기 스크립트 */
+    const projectsPerPage = 9;
+    let currentIndex = 0;
+    const thumbnails = document.querySelectorAll('.thumb');
+    const viewMoreBtn = document.querySelector('.view-more');
+    const filterMenu = document.querySelectorAll('.filter span');
+    let currentCategory = 'all';
+    
+    function filterThumbnails(category) {
+      currentCategory = category;
+      currentIndex = 0;
+      updateViewMore(true);
+    }
+    
+    function updateViewMore(isFirst = false) {
+      const visibleThumbs = [...thumbnails].filter(thumb => {
+        const cat = thumb.dataset.category.toLowerCase();
+        return currentCategory === 'all' || cat === currentCategory;
+      });
+
+      if(isFirst) {
+        thumbnails.forEach(t => t.style.display = 'none');
+        currentIndex = 0;
+      }
+
+      visibleThumbs.forEach((thumb, i) => {
+        if (i >= currentIndex && i < currentIndex + projectsPerPage) {
+          thumb.style.display = 'block';
+        }
+      });
+
+      currentIndex += projectsPerPage;
+      viewMoreBtn.textContent = currentIndex >= visibleThumbs.length ? 'done' : 'view more';
+    }
+    
+    viewMoreBtn.addEventListener('click', () => updateViewMore());
+    
+    filterMenu.forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelector('.filter .on')?.classList.remove('on');
+        btn.classList.add('on');
+        filterThumbnails(btn.textContent.toLowerCase());
+      });
+    });
+
+    /* 팝업 스크립트 (참여도 데이터 반영) */
+    const popup = document.createElement('div');
+    popup.className = 'popup-dim';
+    document.body.appendChild(popup);
+    
+    function openPopup(index) {
+      const target = thumbnails[index];
+      const bgImage = target.style.backgroundImage;
+      const thumbFilename = bgImage.match(/"(.+?)"/)[1];
+      const popupImgSrc = thumbFilename.endsWith("11.png") ? thumbFilename : thumbFilename.replace(/\.jpg|\.png/i, '-popup.jpg');
+      
+      // data 속성 읽기
+      // const designRate = target.dataset.design || '100%';
+      const designRate = target.dataset.design || '';
+      const pubRate = target.dataset.pub || '';
+      const title = target.querySelector('.work').textContent;
+
+      popup.innerHTML = `
+        <div class="popup">
+          <button class="popup-close">×</button>
+          <div class="popup-body">
+            <div class="popup-text">
+              <strong>${title}</strong>
+              <p class="rate-design">디자인 참여도: <span>${designRate}</span></p>
+              <p class="rate-pub">퍼블 참여도: <span>${pubRate}</span></p>
+            </div>
+            <div style="text-align:center; padding:20px;">
+              <img src="${popupImgSrc}" alt="popup image" style="max-width:100%; height:auto;">
+            </div>
+          </div>
+          <div class="popup-footer">
+            <div>
+              <button class="popup-prev"><span class="material-symbols-outlined">arrow_back_ios</span></button>
+              <button class="popup-next"><span class="material-symbols-outlined">arrow_forward_ios</span></button>
+            </div>
+            <button class="popup-exit">닫기</button>
+          </div>
+        </div>
+      `;
+      popup.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    
+      document.querySelector('.popup-close').onclick = closePopup;
+      document.querySelector('.popup-exit').onclick = closePopup;
+      document.querySelector('.popup-prev').onclick = () => openPopup((index - 1 + thumbnails.length) % thumbnails.length);
+      document.querySelector('.popup-next').onclick = () => openPopup((index + 1) % thumbnails.length);
+    }
+    
+    function closePopup() {
+      popup.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+    
+    thumbnails.forEach((thumb, index) => {
+      thumb.addEventListener('click', () => openPopup(index));
+    });
+    
+    updateViewMore(true);
+  </script>
 </body>
 </html>
